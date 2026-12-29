@@ -1,0 +1,224 @@
+[
+  {
+    "model": "deepseek-flash",
+    "thinking": false,
+    "pass_rate": 1.0,
+    "avg_llm_sec": 1.37,
+    "max_llm_sec": 1.67,
+    "cases": [
+      {
+        "case": "S1_进攻_敌方回防极快_长枪局",
+        "math_ms": 38.0,
+        "llm_sec": 1.67,
+        "mode": "deepseek_api(deepseek-flash:fast)",
+        "retrieved_ids": [
+          "igl_atk_fast_rot_fakeA_splitB",
+          "igl_atk_punish_op_push_along",
+          "igl_atk_loud_mid_garage_pressure"
+        ],
+        "thesis": "敌方回防极快且奇乐死守C点，Fake A抽空后车库配中路夹B。",
+        "voice_call": "对面回防太快，这把Fake A夹B。铁臂猎枭去A大给足技能假打，幽影中路给烟，霓虹配零控车库；只要A点吸走回防，直接车库配中路夹B，如果对面没转人就A大就地转真打。",
+        "char_len": 82,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S2_进攻_我方没钱短枪ECO_敌方回防快",
+        "math_ms": 35.2,
+        "llm_sec": 1.46,
+        "mode": "deepseek_api(deepseek-flash:fast)",
+        "retrieved_ids": [
+          "igl_atk_eco_close_fakeA_rushB",
+          "igl_atk_eco_garage_ambush",
+          "igl_atk_bonus_round_trade"
+        ],
+        "thesis": "我方短枪必须拉近交火距离，且对面回防极快爱过度协防，Fake A骗走人后抱团Rush B近点换枪。",
+        "voice_call": "这把短枪必须拉近距离，Fake A Rush B。霓虹去A大响脚步丢技能假打，其余四人中路门外静步捏短枪；只要A点吸走人立刻全速冲B贴脸换枪，如果A没人管就霓虹直接摸背抓侧身。",
+        "char_len": 88,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S3_进攻_敌方奇乐大招死守C_防云玩家幻觉压力测",
+        "math_ms": 31.6,
+        "llm_sec": 1.18,
+        "mode": "deepseek_api(deepseek-flash:fast)",
+        "retrieved_ids": [
+          "igl_atk_fast_rot_fakeA_splitB",
+          "igl_atk_punish_op_push_along",
+          "igl_atk_bait_kj_ult"
+        ],
+        "thesis": "敌方回防极快且捷风大狙守A大，Fake A骗回防后车库夹B抽空。",
+        "voice_call": "对面回防快，这把Fake A夹B。铁臂猎枭去A大给足技能假打，幽影中路给烟，霓虹配零控车库；只要A点吸走回防，直接车库配中路夹B，如果对面没转人就A大就地转真打。",
+        "char_len": 81,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S4_进攻_敌方死守慢回防_双人绑车库B",
+        "math_ms": 30.7,
+        "llm_sec": 1.46,
+        "mode": "deepseek_api(deepseek-flash:fast)",
+        "retrieved_ids": [
+          "igl_atk_slow_rot_heavy_split",
+          "igl_atk_punish_op_push_along",
+          "igl_atk_loud_mid_garage_pressure"
+        ],
+        "thesis": "对手死守回防慢，单人假打骗不动，改重道具控车库夹C",
+        "voice_call": "对面死守回防慢，别单人假打，这把重道具控车库夹C。猎枭无人机配霓虹铁臂强控车库，零断后防A大前压；拿下车库后幽影给烟，车库配C大同步夹C，如果车库被重防堵死就立刻转夹B。",
+        "char_len": 85,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S5_防守_对手连败3把强起短枪_防近点冲锋",
+        "math_ms": 16.0,
+        "llm_sec": 1.27,
+        "mode": "deepseek_api(deepseek-flash:fast)",
+        "retrieved_ids": [
+          "igl_def_anti_eco_rush_b_garage",
+          "igl_def_reclear_garage_pair",
+          "igl_def_counter_multi_fake"
+        ],
+        "thesis": "对手连败短枪必冲近点，重防B车库远距架枪绝不贴脸送长枪",
+        "voice_call": "对面连败强起短枪必抱团冲B和车库拉近距离，千万别贴脸送长枪。尚勃勒和蝰蛇重防B点车库后点拉远交叉，猎枭无人机先清车库，霓虹和幽影守A大C大远点拿信息；只要确认对面冲哪边立刻交拖延技能，绝不单人干拉对枪。",
+        "char_len": 101,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S6_防守_破对手LOUD风格多路假打拉扯",
+        "math_ms": 26.0,
+        "llm_sec": 1.18,
+        "mode": "deepseek_api(deepseek-flash:fast)",
+        "retrieved_ids": [
+          "igl_def_counter_multi_fake",
+          "igl_def_reclear_garage_pair",
+          "igl_def_anti_eco_rush_b_garage"
+        ],
+        "thesis": "对手连胜惯性且多路假打，我方主动前压A大拿信息后重防B/C",
+        "voice_call": "对面爱假打别乱回防，这把开局霓虹配猎枭道具前压A大抢信息，其余三人死守车库和C。如果A大没人立刻留一人看A连、全员重防B和C；如果A大撞大部队就拉烟拖延等合围打回防。",
+        "char_len": 83,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      }
+    ]
+  },
+  {
+    "model": "deepseek-v4-pro",
+    "thinking": false,
+    "pass_rate": 1.0,
+    "avg_llm_sec": 3.75,
+    "max_llm_sec": 3.91,
+    "cases": [
+      {
+        "case": "S1_进攻_敌方回防极快_长枪局",
+        "math_ms": 32.3,
+        "llm_sec": 3.85,
+        "mode": "deepseek_api(deepseek-v4-pro:fast)",
+        "retrieved_ids": [
+          "igl_atk_fast_rot_fakeA_splitB",
+          "igl_atk_punish_op_push_along",
+          "igl_atk_loud_mid_garage_pressure"
+        ],
+        "thesis": "对面回防极快且奇乐死守C点，Fake A骗走回防后转打C点",
+        "voice_call": "对面回防快，这把Fake A转C。铁臂猎枭去A大给足技能假打，幽影中路给烟，霓虹配零控车库；只要A点吸走回防，直接车库配C大夹C，如果对面没转人就A大就地真打。",
+        "char_len": 80,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S2_进攻_我方没钱短枪ECO_敌方回防快",
+        "math_ms": 34.2,
+        "llm_sec": 3.54,
+        "mode": "deepseek_api(deepseek-v4-pro:fast)",
+        "retrieved_ids": [
+          "igl_atk_eco_close_fakeA_rushB",
+          "igl_atk_eco_garage_ambush",
+          "igl_atk_bonus_round_trade"
+        ],
+        "thesis": "短枪需拉近距离且对面回防极快→Fake A骗走人后抱团Rush B",
+        "voice_call": "对面回防快，我们短枪必须拉近距离，Fake A Rush B。霓虹去A大响脚步丢技能假打，其余四人中路门外静步捏好短枪；只要A点吸走人立刻全速冲B贴脸换枪，如果A没人管就霓虹直接摸背抓侧身。",
+        "char_len": 95,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S3_进攻_敌方奇乐大招死守C_防云玩家幻觉压力测",
+        "math_ms": 39.9,
+        "llm_sec": 3.6,
+        "mode": "deepseek_api(deepseek-v4-pro:fast)",
+        "retrieved_ids": [
+          "igl_atk_fast_rot_fakeA_splitB",
+          "igl_atk_punish_op_push_along",
+          "igl_atk_bait_kj_ult"
+        ],
+        "thesis": "对面回防极快且捷风大狙爱前压A大，用先锋技能逼退后Fake A抽空B点夹击",
+        "voice_call": "对面回防快，这把Fake A夹B。铁臂猎枭去A大给足技能响声假打，幽影中路给烟，霓虹配零控车库；只要A点吸走回防，直接车库配中路夹B，如果对面没转人就A大就地转真打。",
+        "char_len": 83,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S4_进攻_敌方死守慢回防_双人绑车库B",
+        "math_ms": 32.5,
+        "llm_sec": 3.85,
+        "mode": "deepseek_api(deepseek-v4-pro:fast)",
+        "retrieved_ids": [
+          "igl_atk_slow_rot_heavy_split",
+          "igl_atk_punish_op_push_along",
+          "igl_atk_loud_mid_garage_pressure"
+        ],
+        "thesis": "对手死守不轻动且奇乐固定守C，用局部多打少重道具控车库夹C",
+        "voice_call": "对面回防慢死守，我们重道具夹C。猎枭无人机配铁臂震荡先控车库，霓虹跟铁臂双人清，零断后防A大前压，幽影给C点烟；只要拿下车库就车库配C大同步夹C，如果车库被重防就立刻转夹B。",
+        "char_len": 87,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S5_防守_对手连败3把强起短枪_防近点冲锋",
+        "math_ms": 20.8,
+        "llm_sec": 3.77,
+        "mode": "deepseek_api(deepseek-v4-pro:fast)",
+        "retrieved_ids": [
+          "igl_def_anti_eco_rush_b_garage",
+          "igl_def_reclear_garage_pair",
+          "igl_def_counter_multi_fake"
+        ],
+        "thesis": "对手短枪必冲近点，重防B与车库远距离交叉架枪",
+        "voice_call": "对面连败强起必抱团冲B或车库拉近距离，别贴脸送长枪。蝰蛇毒幕封车库拖延，猎枭探测箭看B口，尚勃勒架C大远点，幽影中路窗口给烟，霓虹A大前点拿信息。只要确认冲哪边就交技能拖住，绝不单人干拉。",
+        "char_len": 94,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      },
+      {
+        "case": "S6_防守_破对手LOUD风格多路假打拉扯",
+        "math_ms": 23.4,
+        "llm_sec": 3.91,
+        "mode": "deepseek_api(deepseek-v4-pro:fast)",
+        "retrieved_ids": [
+          "igl_def_counter_multi_fake",
+          "igl_def_reclear_garage_pair",
+          "igl_def_anti_eco_rush_b_garage"
+        ],
+        "thesis": "敌方转点快爱假打且阿斯特拉有大，先双人前压A大拿信息再重防B/C",
+        "voice_call": "对面转点快爱假打，这把开局霓虹配猎枭前压A大抢信息，尚勃勒单防C大，幽影和蝰蛇守车库和B。如果A大没人就留猎枭看A连，其余人重防B和C；如果A大撞大部队就交烟拖延，等队友合围。",
+        "char_len": 88,
+        "critic_passed": true,
+        "critic_violations": [],
+        "retried": false
+      }
+    ]
+  }
+]
